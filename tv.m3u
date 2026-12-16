@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1,Live TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ab7b51986d1d5c71ae7a3eccfa387547:90543e8dd493f5dc0e105ce32fd964e0
+https://login.bheem.tv/bpk-tv/22374/output/index.mpd
